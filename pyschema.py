@@ -113,7 +113,7 @@ class SchemaNode(object):
             executed = True
             if callable(code_like):
                 ret_value = code_like()
-            elif isinstance(code_like, basestring):
+            elif isinstance(code_like, string_types):
                 try:
                     ret_value = eval(code_like)
                 except:
